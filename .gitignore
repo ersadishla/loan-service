@@ -1,0 +1,8 @@
+# Local environment overrides — keep .env.example committed, never the real .env.
+.env
+
+# Build output.
+/bin/
+
+# Logs and local scratch.
+*.log

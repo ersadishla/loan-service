@@ -1,0 +1,10 @@
+version: "2"
+
+# Default linters (errcheck, govet, ineffassign, staticcheck, unused) plus a few
+# extras. The "exported must have a doc comment" rule is intentionally left off
+# (revive) to avoid noise on trivial getters.
+linters:
+  enable:
+    - misspell    # spelling mistakes in comments/strings
+    - unconvert   # redundant type conversions
+    - gocritic    # assorted correctness/style diagnostics

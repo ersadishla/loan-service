@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    image: amartha/loan-service
+    ports:
+      - "8080:8080"
+    # Overrides come from .env if present; otherwise the binary's built-in
+    # defaults apply. See .env.example for the full list of knobs.
+    env_file:
+      - path: .env
+        required: false
+    restart: unless-stopped
